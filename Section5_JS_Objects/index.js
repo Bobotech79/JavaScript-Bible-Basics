@@ -72,3 +72,27 @@
 // myObject = {
 //   a: true
 // }; // Uncaught TypeError: Assignment to constant variable.
+
+
+
+
+//----------------------------------------------------//
+
+ /**
+  * CHALLENGE 2
+  * 
+  * Create variable "myObject" and add property "a" - 10.
+  * "copyOfMyObject" and its value should be myObject.
+  * Add new property "b" with value false to the "copyOfMyObject"
+  * Print to the console "myObject" and "copyOfMyObject" 
+  * and interpret results.
+  */
+
+let myObject = { a: 10 };
+let copyOfMyObject = myObject;
+
+copyOfMyObject.b = false;
+
+console.log(myObject);
+console.log(copyOfMyObject);
+
